@@ -1,0 +1,24 @@
+# gecompileerde bestanen of mappen
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# de database
+*.sqlite3
+*.db
+*.sqbpro
+
+# instellingsbestanden
+settings.py
+.env
+
+# verborgen map van de virtuele omgeving
+.venv
+env/
+venv/
+
+# instellingenbestand
+config.ini
