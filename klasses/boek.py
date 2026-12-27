@@ -9,7 +9,7 @@ from dataclasses import dataclass
 
 
 @dataclass
-class boek:
+class Boek:
     id: int
     titel: str
     auteur: str

@@ -9,7 +9,7 @@ from dataclasses import dataclass
 
 
 @dataclass
-class lid:
+class Lid:
     id: int
     naam: str
     email: str
