@@ -19,6 +19,3 @@ settings.py
 .venv
 env/
 venv/
-
-# instellingenbestand
-config.ini
