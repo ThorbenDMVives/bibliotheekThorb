@@ -6,8 +6,8 @@ Created on Sun Dec 27 15:29:51 2026
 """
 
 import sqlite3
-from klasses.boek import Boek
-from klasses.lid import Lid
+from domain_layer.boek import Boek
+from domain_layer.lid import Lid
 
 def alle_boeken(database_pad):
     with sqlite3.connect(database_pad) as dbconnectie:
