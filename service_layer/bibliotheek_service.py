@@ -12,7 +12,7 @@ def leen_uit(database_pad, boek_id, lid_id):
     if boek is None: 
         return "Boek is niet gevonden"
     if boek.lidId is not None:
-        return "DIt boek is al uitgeleend"
+        return "Dit boek is al uitgeleend"
     if lid_id not in [lid.id for lid in alle_leden(database_pad)]:
         return "Lid niet gevonden"
     wijzig_uitlening(database_pad, boek_id, lid_id, date.today())
