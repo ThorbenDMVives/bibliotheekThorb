@@ -13,5 +13,6 @@ class Boek:
     id: int
     titel: str
     auteur: str
+    jaar: int | None = None
     lidId: int | None = None
     uitleendatum: str | None = None

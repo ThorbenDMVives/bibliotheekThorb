@@ -11,7 +11,7 @@ from service_layer.bibliotheek_service import leen_uit, breng_terug
 
 def start_menu():
     while True:
-        print("Boeken tonen  2. Uitlenen  3. Terugbrengen  0. Stoppen")
+        print("1. Boeken tonen  2. Uitlenen  3. Terugbrengen  0. Stoppen")
         keuze = input("keuze: ")
         
         if keuze == "1":
