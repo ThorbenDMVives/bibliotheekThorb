@@ -26,7 +26,7 @@ def alle_leden(database_pad):
 def zoek_boek(database_pad, boek_id):
     with sqlite3.connect(database_pad) as dbconnectie:
         mijncursor = dbconnectie.cursor()
-        mijncursor.execute("SELECT Id, Titel, Auteur, Jaar, LidId, Uitleendatum FROM Boek WHERE Id = ?", (boek_id,))
+        mijncursor.execute("SELECT Id, Titel, Auteur, LidId, Uitleendatum FROM Boek WHERE Id = ?", (boek_id,))
         row = mijncursor.fetchone()
     return Boek(*row) if row else None
 
